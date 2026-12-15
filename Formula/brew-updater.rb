@@ -1,8 +1,8 @@
 class BrewUpdater < Formula
   desc "Daily Homebrew update check with a clickable macOS notification"
   homepage "https://github.com/aroglahcim/brew-updater"
-  url "https://github.com/aroglahcim/brew-updater/archive/refs/tags/v1.1.2.tar.gz"
-  sha256 "83f37d2540afbebafbecd8e07d620eb116af52a820e5e158f111210605b1ca70"
+  url "https://github.com/aroglahcim/brew-updater/archive/refs/tags/v1.1.3.tar.gz"
+  sha256 "3beba29707c2c4f31322653a4a806547e3f884ce1423dfc3d4083b75a3dbc4e8"
   license "Apache-2.0"
 
   livecheck do
